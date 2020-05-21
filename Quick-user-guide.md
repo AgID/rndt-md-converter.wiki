@@ -6,7 +6,9 @@ The solution can be also used for a stricter transformation of metadata from INS
 
 The figure below shows the converter homepage.
 
-
+<p align="center">
+  <img width="725" height="626" alt="rndt-md-converter-homepage-en" src="https://github.com/AgID/rndt-md-converter/blob/master/images/converter-homepage-en.png">
+</p>
 
 The 3 input fields (parameters) are all required and shall be filled in as follows:
 
@@ -18,7 +20,9 @@ Then click on **TRANSFORM** button.
 
 The page below appears:
 
-
+<p align="center">
+  <img width="785" height="129" alt="rndt-md-converter-output-en" src="https://github.com/AgID/rndt-md-converter/blob/master/images/converter-output-en.png">
+</p>
 
 Click on **NEW REQUEST** button to return to the converter homepage and send a new request.
 
