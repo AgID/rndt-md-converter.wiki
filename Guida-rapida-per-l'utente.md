@@ -12,9 +12,9 @@ L'applicazione presenta la seguente maschera iniziale:
 
 I 3 campi di input sono tutti obbligatori e vanno così compilati:
 
-- Organizzazione: il nome della PA di cui si vogliono estrarre i metadati.
-- Numero record richiesti: numero dei record che si vogliono trasformare. Il numero massimo è 100.
-- Numero primo record: il record da cui partire per l'interrogazione. Ad esempio, per avere i record dal 101 al 150, si possono richiedere 50 record a partire dal numero 101.
+- _Organizzazione_: il nome della PA di cui si vogliono estrarre i metadati.
+- _Numero record richiesti_: numero dei record che si vogliono trasformare. Il numero massimo è 100.
+- _Numero primo record_: il record da cui partire per l'interrogazione. Ad esempio, per avere i record dal 101 al 150, si possono richiedere 50 record a partire dal numero 101.
 
 Una volta impostati i parametri si può cliccare sul bottone **TRASFORMA**.
 
