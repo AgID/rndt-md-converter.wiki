@@ -4,7 +4,7 @@ La trasformazione permette ad una PA di ottenere i propri metadati conformi alle
 
 ## Uso dell'applicazione
 
-L'applicazione presenta la seguente maschera iniziale:
+L'applicazione presenta la seguente pagina iniziale:
 
 <p align="center">
   <img width="633" height="618" alt="rndt-md-converter-homepage" src="https://github.com/AgID/rndt-md-converter/blob/master/images/converter-homepage.png">
@@ -19,6 +19,7 @@ I 3 campi di input sono tutti obbligatori e vanno così compilati:
 Una volta impostati i parametri si può cliccare sul bottone **TRASFORMA**.
 
 Appare quindi la seguente schermata:
+
 
 <p align="center">
   <img width="786" height="129" alt="rndt-md-converter-output" src="https://github.com/AgID/rndt-md-converter/blob/master/images/converter-output.png">
