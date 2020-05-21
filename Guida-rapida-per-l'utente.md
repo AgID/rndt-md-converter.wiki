@@ -27,7 +27,7 @@ Appare quindi la seguente schermata:
 
 Cliccando su **NUOVA RICHIESTA** si ritorna alla pagina iniziale per inserire una nuova richiesta.
 
-Cliccando su **SCARICA** viene richiesto di scaricare un file zip con nome
+Cliccando su **DOWNLOAD** viene richiesto di scaricare un file zip con nome
 
 _&lt;data&gt; &lt;ora&gt;\_&lt;nome amministrazione&gt;.zip_
 
