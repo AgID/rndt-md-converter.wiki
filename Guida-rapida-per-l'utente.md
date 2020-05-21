@@ -21,7 +21,7 @@ Una volta impostati i parametri si può cliccare sul bottone **TRASFORMA**.
 Appare quindi la seguente schermata:
 
 <p align="center">
-  <img width="633" height="618" alt="rndt-md-converter-output" src="https://github.com/AgID/rndt-md-converter/blob/master/images/converter-output.png">
+  <img width="786" height="129" alt="rndt-md-converter-output" src="https://github.com/AgID/rndt-md-converter/blob/master/images/converter-output.png">
 </p>
 
 Cliccando su **NUOVA RICHIESTA** si ritorna alla pagina iniziale per inserire una nuova richiesta.
