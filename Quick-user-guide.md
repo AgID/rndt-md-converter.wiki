@@ -20,6 +20,7 @@ Then click on **TRANSFORM** button.
 
 The page below appears:
 
+
 <p align="center">
   <img width="785" height="129" alt="rndt-md-converter-output-en" src="https://github.com/AgID/rndt-md-converter/blob/master/images/converter-output-en.png">
 </p>
