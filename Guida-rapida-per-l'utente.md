@@ -34,6 +34,6 @@ _&lt;data&gt; &lt;ora&gt;\_&lt;nome amministrazione&gt;.zip_
 Il file zip, che rappresenta l'output della trasformazione, contiene i seguenti files:
 
 - _ReadMe.txt_: un file di testo riassuntivo del contenuto dello zip;
-- _CSWResponseOLD.xml_: la risposta CSW del catalogo RNDT basata sui parametri della richiesta (amministrazione responsabile, numero record iniziale e numero record totali) secondo il profilo RNDT di cui al Decreto 2011;
-- _CSWResponseNEW.xml_: la risposta CSW del catalogo RNDT secondo il nuovo profilo (ovvero la risposta CSW CSWResponseOLD.xml trasformata attraverso lo script XSLT);
+- _CSWResponseOLD.xml_: la risposta CSW basata sui parametri della richiesta (amministrazione responsabile, numero record iniziale e numero record totali) secondo il profilo RNDT di cui al Decreto 2011 / INSPIRE v.1.3;
+- _CSWResponseNEW.xml_: la risposta CSW basata sul nuovo profilo (ovvero la risposta CSW CSWResponseOLD.xml trasformata attraverso lo script XSLT);
 - _MetadataRecords.zip_: un file zip che contiene i singoli record trasformati e salvati separatamente. I record sono identificati con un numero progressivo.
