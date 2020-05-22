@@ -14,7 +14,7 @@ The figure below shows the converter homepage.
 
 The 3 input fields (parameters) are all required and shall be filled in as follows:
 
-- _Organisation_: the name of the organisation (i.e. public administration) provider of metadata records to be transformed.
+- _Organisation name_: the name of the organisation (i.e. public administration) provider of metadata records to be transformed.
 - _Max records_: number of records that should be returned from the result set of the query and transformed. The maximum number is set to 100, but it can be changed. Value must be a positive integer.
 - _Start position_: used to indicate at which record position the catalogue should start generating output or the first record to start querying. Value must be a non-zero positive integer.
 
