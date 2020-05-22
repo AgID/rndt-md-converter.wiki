@@ -1,4 +1,6 @@
-**RNDT metadata converter** consente di interrogare un catalogo CSW ed estrarre i metadati trasformati secondo le specifiche del nuovo profilo dei metadati RNDT 2.0, dal profilo precedente definito con il Decreto 10/11/2011.
+**RNDT metadata converter** consente di interrogare un catalogo CSW ed estrarre i metadati trasformati da un profilo di metadati ad un altro, purchè basati entrambi sullo Standard ISO TS 19139.
+
+In Italia, dal profilo precedente definito con il Decreto 10/11/2011 al nuovo profilo dei metadati RNDT 2.0.
 
 La trasformazione permette ad una PA di ottenere i propri metadati conformi alle nuove regole e, nel caso di qualche informazione mancante, valutare le ulteriori modifiche necessarie da apportare per adeguarli al nuovo profilo.
 
