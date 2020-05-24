@@ -9,7 +9,7 @@ La trasformazione permette ad una PA di ottenere i propri metadati conformi alle
 L'applicazione presenta la seguente pagina iniziale:
 
 <p align="center">
-  <img width="633" height="618" alt="rndt-md-converter-homepage" src="https://github.com/AgID/rndt-md-converter/blob/master/images/converter-homepage.png">
+  <img width="631" height="607" alt="rndt-md-converter-homepage" src="https://github.com/AgID/rndt-md-converter/blob/master/images/converter-homepage.png">
 </p>
 
 I 3 campi di input sono tutti obbligatori e vanno così compilati:
