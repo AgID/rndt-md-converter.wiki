@@ -9,7 +9,7 @@ The solution can be used for a stricter transformation of metadata from INSPIRE 
 The figure below shows the converter homepage.
 
 <p align="center">
-  <img width="725" height="626" alt="rndt-md-converter-homepage-en" src="https://github.com/AgID/rndt-md-converter/blob/master/images/converter-homepage-en.png">
+  <img width="705" height="622" alt="rndt-md-converter-homepage-en" src="https://github.com/AgID/rndt-md-converter/blob/master/images/converter-homepage-en.png">
 </p>
 
 The 3 input fields (parameters) are all required and shall be filled in as follows:
